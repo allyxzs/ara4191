@@ -1,0 +1,10 @@
+name: ara4191
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pet Emergencies Organizer — Organizer for pet emergencies with records, documents and shared responsibilities (ARA 4191, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4191:
+    main: src/main.cr
